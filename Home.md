@@ -1,0 +1,3 @@
+卷积神经网络通过逐步探索上下文和语义特征，在边缘检测方面取得了重大进展。然而，随着感受野的扩大，局部细节逐渐被抑制。最近，vision transformer在捕获远程依赖方面表现出了出色的能力。受此启发，我们提出了一种新的基于变换器的边缘检测器，边缘检测变换器（EDTER），通过同时利用完整的图像上下文信息和详细的局部线索来提取清晰清晰的对象边界和有意义的边缘。EDTER分两个阶段工作。在第一阶段，使用全局转换器编码器在粗粒度图像块上捕获长距离全局上下文。然后在第二阶段，本地transformer编码器在细粒度补丁上工作，以挖掘短程本地线索。每个transformer编码器后面都有一个精心设计的双向多级聚合解码器，以实现高分辨率功能。最后，通过特征融合模块将全局背景和局部线索相结合，并将其输入决策头进行边缘预测。
+
+https://mp.weixin.qq.com/s?__biz=MzUxNjcxMjQxNg==&mid=2247545680&idx=3&sn=992a4f7dd655b514cd5a8b7cc8d6c5a4&chksm=f9a141dfced6c8c95bd672823a62c313753eebf19a54601879a7e47da46d9d8632ae4bda328f&mpshare=1&scene=1&srcid=0430u8iF3bEtskeXoIIe7dto&sharer_sharetime=1651250280712&sharer_shareid=27659cfc69b2d1e23cce8713b78021ba&version=4.0.6.6516&platform=win#rd
